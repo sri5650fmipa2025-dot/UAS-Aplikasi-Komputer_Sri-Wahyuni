@@ -7,8 +7,8 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 ---
 
 ## 👤 Identitas Mahasiswa
-* *Nama:* 
-* *NIM:* 
+* *Nama: Sri Wahyuni* 
+* *NIM: 25030630107* 
 * *Program Studi:* Matematika S1 — Universitas Negeri Yogyakarta
 * *Mata Kuliah:* Aplikasi Komputer (SMT60309)
 
