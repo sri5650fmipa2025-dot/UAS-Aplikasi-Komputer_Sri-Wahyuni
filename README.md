@@ -6,7 +6,7 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 
 ---
 
-## 👤 Identitas Mahasiswa
+## Identitas Mahasiswa
 * **Nama:** Sri Wahyuni
 * **NIM:** 25030630104
 * **Program Studi:** Matematika S1 
@@ -14,7 +14,7 @@ Di dalam repositori ini terdapat kumpulan hasil kerja pengolahan dokumen menggun
 
 ---
 
-## 📁 Struktur Isi Repositori
+## Struktur Isi Repositori
 Sesuai dengan ketentuan tugas, repositori ini memuat beberapa jenis file berikut:
 1. *File Notebook EMT (.en)*: File sumber hasil praktikum dan perhitungan menggunakan Euler Math Toolbox.
 2. *Folder Images/*: Kumpulan file gambar dan grafik pendukung yang dihasilkan dari EMT maupun ilustrasi dokumen.
@@ -24,7 +24,7 @@ Sesuai dengan ketentuan tugas, repositori ini memuat beberapa jenis file berikut
 
 ---
 
-## 📄 Daftar File PDF Hasil Akhir
+## Daftar File PDF Hasil Akhir
 Berikut adalah tautan langsung menuju seluruh dokumen PDF hasil akhir yang telah dikerjakan (klik pada judul untuk membuka/mengunduh file):
 
 * *[1. Pekan 2: Pengenalan Software Euler Math Toolbox](./TugasAplikom2Sri25030630104.pdf)* — Pengenalan perangkat lunak matematika gratis untuk komputasi simbolik maupun numerik berbasis lembar kerja interaktif (EMT), beserta panduan instalasi perangkat lunak pendukung perkuliahan seperti GeoGebra, LaTeX (MiKTeX), dan Maxima.
